@@ -1,0 +1,11 @@
+[package]
+name = "relam-audit"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Relaminarization hysteresis audit: sweep a governed system up, down, and after a wipe, and report the gap and the reset verdict."
+readme = "README.md"
+keywords = ["hysteresis", "audit", "governor", "state", "relaminarization"]
+categories = ["science"]
+
+[dependencies]
